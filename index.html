@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111318">
+<title>Roblox • Buscar amigos</title><link rel="stylesheet" href="/style.css">
+</head>
+<body><main>
+<header><div class="logo">R</div><div><h1>Buscar amigos</h1><p>Encontre alguém dentro da sua lista do Roblox.</p></div></header>
+<section class="panel">
+<label for="nick">Seu nick do Roblox</label>
+<div class="inputrow"><input id="nick" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Ex.: Builderman"><button id="load">Carregar amigos</button></div>
+<p class="hint">Digite seu nome de usuário (@ não é necessário). Não precisa informar senha.</p>
+<div class="search"><span>⌕</span><input id="filter" placeholder="Pesquisar entre seus amigos..." disabled autocomplete="off"></div>
+<div id="status" class="status">Informe seu nick para começar.</div>
+<div class="summary"><strong id="count">0 amigos</strong><span id="shown"></span></div>
+<div id="list" class="list"><div class="empty"><b>Sua lista aparecerá aqui</b>Depois de carregar seus amigos, pesquise pelo nick ou nome de exibição.</div></div>
+<p class="foot">As consultas são feitas pelo servidor deste site para evitar CORS. A página usa somente informações públicas do Roblox; não pede senha, cookie ou acesso à conta. O Roblox pode limitar temporariamente as consultas.</p>
+</section></main><script src="/app.js" defer></script></body></html>
